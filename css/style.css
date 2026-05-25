@@ -1,0 +1,940 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --topbar: #C8A77F;
+    --highlight-btn: #F2DEC5;
+    --nav-links-color: #FFFFFF;
+    --font-colorh1: #FAEAD7;
+    --nav_links: #F2DEC5;
+    --border_line: #E5D1B9;
+    --footer_about: #F1DABF;
+    --footer_about_desc: #F5E7D5;
+    --aesthetic_desc: #EDE0D1;
+    --new_arrrivals_dare_desc: #F8E6D0;
+    --new_arrivals_view_btn: #DBB28F;
+    --banner_card_head: #F5E4D2;
+    --banner_card_desc_content: #D9CEC1;
+    --footer-desc_abt:#F5E7D5;
+}
+
+@font-face {
+    font-family: 'Larken DEMO';
+    src: url('../font/Larken\ DEMO.ttf');
+    font-family: 'Roashe';
+    src: url('../font/Roashe\ Personal\ Use\ Only.ttf');
+    font-family: 'agaleoz';
+    src: url('../font/agaleoz.otf');
+    font-family: 'Playfair Display';
+    src: url('../font/PlayfairDisplay-VariableFont_wght.ttf');
+    font-family: 'Playfair Display italic';
+    src: url('../font/PlayfairDisplay-Italic-VariableFont_wght.ttf');
+}
+
+/* common element */
+
+ul {
+    list-style: none;
+}
+
+a {
+    display: inline-block;
+    text-decoration: none;
+}
+
+/* img {
+    max-width: 100%;
+} */
+
+p {
+    text-transform: capitalize;
+    font-family: var('Larken DEMO');
+    font-size: 20px;
+    font-weight: 400;
+}
+
+body {
+    background-image: url(../assets/background\ img.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+h1 {
+    font-family: 'Roashe';
+    font-size: 56px;
+    color: var(--font-colorh1);
+
+}
+
+h2 {
+    font-family: 'agaleoz';
+    font-size: 70px;
+    font-weight: 400;
+    text-transform: capitalize;
+}
+
+/* commonclass */
+
+.container {
+    max-width: 1820px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.sec_padd {
+    padding-bottom: 60px;
+    padding-top: 60px;
+}
+
+.row {
+    display: flex;
+    flex-wrap: nowrap;
+    margin: 0 -20px;
+}
+
+.col {
+    padding: 0 20px;
+}
+
+.col-16 {
+    width: 16.66%;
+}
+
+.col-20 {
+    width: 20%;
+}
+
+.col-25 {
+    width: 25%;
+}
+
+.col-33 {
+    width: 33.33%;
+}
+
+.col-40 {
+    width: 40%;
+}
+
+.col-60 {
+    width: 60%;
+}
+
+
+
+/* topbar section */
+
+.top_bar {
+    background-color: var(--topbar);
+}
+
+.top_heading p {
+    text-align: center;
+}
+
+.nav_upper {
+    margin-bottom: 5px;
+}
+
+.nav_bar {
+    background-color: rgba(248, 248, 248, 0.2);
+    padding: 16px;
+    border-bottom: 1px solid var(--border_line);
+}
+
+.nav_logo .nav_heading {
+    text-align: center;
+}
+
+.nav_lower {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.nav_phone {
+    color: white;
+    display: inline;
+}
+
+.contact {
+    color: var(--nav-links-color);
+}
+
+.nav_links ul {
+    display: flex;
+    list-style: none;
+    color: var(--font-colorh1);
+}
+
+.nav_links ul li {
+    margin-left: 28px;
+}
+
+.nav_links ul li a {
+    font-family: 'Larken DEMO';
+    font-size: 15px;
+    color: var(--nav-links-color);
+    text-transform: capitalize;
+}
+
+.nav_icons a {
+    color: var(--nav-links-color);
+    margin-left: 22px;
+}
+
+.nav_icon {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* banner */
+
+.banner {
+    background-image: url('../assets/background\ img.jpeg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.main_head {
+    max-width: 474px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.main_head h1 {
+    font-family: 'Agaleoz';
+    font-size: 70px;
+    font-weight: 400;
+}
+
+.main_head_desc {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.main_head_desc p {
+    font-family: 'Larken DEMO';
+    font-size: 20px;
+    font-weight: 400;
+    color: var(--font-colorh1);
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.main_head_img {
+    max-width: 477px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.main_head_img img {
+    width: 100%;
+    margin-bottom: 44px;
+}
+
+.main_left_img {
+    position: absolute;
+    top: 35%;
+}
+
+.left_desc {
+    max-width: 239px;
+    min-height: 244px;
+    background-image: url('../assets/presented\ by\ box.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    top: 65%;
+    left: 10%;
+}
+
+.left_desc p {
+    font-family: 'Larken DEMO';
+    font-size: 24px;
+    font-weight: 400;
+    color: var(--footer_about);
+    padding: 90px 39.5px;
+    text-align: center;
+}
+
+.main_right_img {
+    max-width: 239px;
+    position: absolute;
+    top: 45%;
+    right: 15%;
+}
+
+.main_right_img img {
+    width: 100%;
+}
+
+.right_round_img {
+    max-width: 111px;
+    position: absolute;
+    top: 60%;
+    right: -5%;
+}
+
+.ringht_content_desc {
+    max-width: 294px;
+    position: absolute;
+    top: 90%;
+    right: 10%;
+}
+
+.ringht_content_desc p {
+    color: var(--footer_about);
+    font-size: 36px;
+    font-family: 'Larken DEMO';
+    font-weight: 400;
+}
+
+.banner_btn_wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 74px;
+}
+
+.banner_btn_box {
+    background: linear-gradient(to left, #000000, #DAA87E);
+    max-width: 296px;
+    border-radius: 74px;
+    border: none;
+
+
+}
+
+.banner_btn {
+    color: var(--highlight-btn);
+    padding: 23px 61.5px;
+    font-size: 32px;
+}
+
+.banner_arrow {
+    max-width: 90px;
+}
+
+.banner_arrow_img {
+    width: 100%;
+    margin-left: 16px;
+}
+
+.banner_card_one {
+    background-image: url('../assets/grounwithhand.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-bottom: 1028px;
+}
+
+.banner_img {
+    max-width: 586px;
+}
+
+
+.banner_card_content {
+    padding: 69px 28px 23px 28px;
+}
+
+.banner_card_head {
+    max-width: 362px;
+}
+
+.banner_card_head_title {
+    font-family: 'Playfair Display';
+    font-size: 40px;
+    font-weight: 400;
+    color: var(--banner_card_head);
+    margin-bottom: 59px;
+}
+
+.banner_card_head_desc {
+    max-width: 530px;
+}
+
+.banner_card_desc {
+    color: var(--banner_card_desc_content);
+    font-family: 'Playfair Display';
+    font-size: 24px;
+    font-weight: 400;
+    margin-bottom: 166px;
+}
+
+.banner_btn2_wrap {
+    display: flex;
+    justify-content: space-between;
+}
+
+.banner_btn_two {
+    max-width: 225px;
+    background: transparent;
+    border: 1px solid #FFFEFE;
+    border-radius: 55px;
+}
+
+.banner_btn_content {
+    font-family: 'Playfair Display';
+    font-size: 32px;
+    padding: 23px 26px;
+    color: #FFFEFE;
+}
+
+.banner_btn2_right_arrow {
+    max-width: 91px;
+}
+
+/* new_arrivals */
+
+.new_arrivals {
+    background-color: #000000;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-top: 1px solid var(--border_line);
+}
+
+.new_arrivals_1st_part {
+    display: flex;
+    padding-top: 60px;
+    margin-bottom: 137px;
+}
+
+.new_arrivals_left {
+    margin-right: 79px;
+}
+
+.UNLEASH {
+    font-family: 'Playfair Display';
+    font-size: 40px;
+    font-weight: 400;
+    color: var(--border_line);
+    max-width: 576px;
+    margin-bottom: 324px;
+    border-bottom: 1px solid var(--border_line);
+}
+
+.unlaeash_lower_part {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--border_line);
+}
+
+.new1 {
+    font-family: 'Playfair Display italic';
+    font-size: 48px;
+    font-size: 600;
+    color: var(--border_line);
+}
+
+.date {
+    font-family: 'Playfair Display italic';
+    font-size: 48px;
+    font-size: 600;
+    color: var(--border_line);
+}
+
+.new_arrivals_img {
+    max-width: 514px;
+}
+
+.new_arrivals_img img {
+    width: 100%;
+}
+
+.new_arrivals_dare {
+    margin-left: 90px;
+}
+
+.dare_head {
+    font-size: 40px;
+    font-weight: 400;
+    font-family: 'Playfair Display';
+    color: var(--border_line);
+    margin-bottom: 42px;
+    max-width: 259px;
+}
+
+.dare_desc {
+    font-family: 'Playfair Display';
+    font-size: 24px;
+    font-weight: 400;
+    color: var(--new_arrrivals_dare_desc);
+    max-width: 445px;
+}
+
+.new_arrivals_2nd_part {
+    display: flex;
+    justify-content: space-between;
+}
+
+.second_head {
+    font-size: 40px;
+    font-weight: 400;
+    color: var(--border_line);
+    max-width: 503px;
+    margin-bottom: 116px;
+}
+
+
+.view_col_link {
+    font-size: 24px;
+    font-family: 'Playfair Display';
+    font-weight: 400;
+    color: var(--new_arrivals_view_btn);
+    border-bottom: 1px solid var(--border_line);
+}
+
+.top-right {
+    max-width: 26px;
+}
+
+.top-right img {
+    width: 100%;
+    margin-left: 17px;
+}
+
+
+
+/* latestcollection */
+
+
+.latest_collection {
+    background-image: url(../assets/background\ img.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-top: 1px solid var(--border_line);
+}
+
+.section_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 46px;
+    margin-bottom: 120px;
+}
+
+.section_heding {
+    font-family: 'Larken DEMO';
+    font-size: 55px;
+    font-weight: 400;
+    color: var(--highlight-btn);
+}
+
+.view_link {
+    font-family: 'Larken DEMO';
+    font-size: 36px;
+    color: var(--highlight-btn);
+    font-weight: 500;
+    text-decoration: underline;
+    margin-right: 33px;
+}
+
+.arrow_sign img {
+    max-width: 39px;
+}
+
+.arrow_circle {
+    max-width: 91px;
+    min-height: 91px;
+    border-radius: 50%;
+    border: 1px solid var(--nav-links-color);
+    padding: 24.5px 26px 24.5px 26px;
+
+}
+
+/* latest_collection card */
+
+.collection_img {
+    max-width: 400px;
+}
+
+.collection_img img {
+    width: 100%;
+    margin-bottom: 28px;
+}
+
+.collection_label {
+    font-family: 'Larken DEMO';
+    font-size: 30px;
+    font-weight: 400;
+    margin-bottom: 46px;
+    color: var(--border_line);
+    text-align: center;
+}
+
+.festival_collection {
+    background-image: url('../assets/background\ img.jpeg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-top: 1px solid var(--border_line);
+}
+
+/* aesthetic_jewellery */
+
+.aesthetic {
+    background-image: url(../assets/background\ img.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-top: 1px solid var(--border_line);
+}
+
+.aesthetic_content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-top: 210px;
+}
+
+.aesthetic_heading {
+    font-family: 'Larken DEMO';
+    font-size: 55px;
+    color: var(--highlight-btn);
+    font-weight: 400;
+    margin-bottom: 75px;
+}
+
+.aesthetic_desc1 {
+    font-family: 'Larken DEMO';
+    font-size: 27px;
+    color: var(--aesthetic_desc);
+    font-weight: 100;
+    margin-bottom: 20px;
+}
+
+.aesthetic_desc2 {
+    font-family: 'Larken DEMO';
+    font-size: 27px;
+    color: var(--aesthetic_desc);
+    font-weight: 100;
+    margin-bottom: 38px;
+}
+
+.know_btn {
+    font-family: 'Larken DEMO';
+    font-size: 27px;
+    text-transform: capitalize;
+    color: var(--border_line);
+    max-width: 224px;
+    padding: 26px 40px;
+    border: 1px solid var(--border_line);
+}
+
+.aesthetic_main_wrapper {
+    padding-top: 109.04px;
+    position: relative;
+    margin-bottom: 109.04px;
+}
+
+.aesthetic_main_img {
+    max-width: 764px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.aesthetic_ellipse_up {
+    position: absolute;
+    top: 35px;
+    right: 40px;
+    overflow: hidden;
+}
+
+.aesthetic_ellipse_up img {
+    max-width: 210px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.aesthetic_ellipse_lower {
+    position: absolute;
+    bottom: -80px;
+    left: 90px;
+}
+
+.aesthetic_ellipse_lower img {
+    max-width: 170px;
+    width: 100%;
+}
+
+/* party_collection */
+
+.party_collection {
+    border-top: 1px solid var(--border_line);
+}
+
+/* rating */
+
+.rating {
+    background-image: url('../assets/background\ img.jpeg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    border-top: 1px solid var(--border_line);
+    padding-top: 84px;
+}
+
+.rating_tag {
+    font-family: 'Larken DEMO';
+    font-size: 22px;
+    font-weight: 400;
+    color: var(--border_line);
+    display: block;
+    text-align: center;
+    text-transform: capitalize;
+    margin-bottom: 12px;
+}
+
+.rating_head {
+    font-family: 'Larken DEMO';
+    font-size: 50px;
+    font-weight: 800;
+    color: var(--footer_about);
+    max-width: 658px;
+    margin: 0 auto;
+    text-transform: capitalize;
+    margin-bottom: 15px;
+}
+
+.rating_subtext {
+    color: var(--border_line);
+    font-size: 22px;
+    font-weight: 400;
+    font-family: 'Larken DEMO';
+    max-width: 828px;
+    margin: 0 auto;
+    margin-bottom: 68px;
+}
+
+.rating_card {
+    background: linear-gradient(#000000, #A27948);
+    border: 1px solid var(--border_line);
+    border-radius: 10px;
+    padding: 87px 39px;
+    text-align: left;
+    margin-bottom: 54px;
+}
+
+.rating_avatar {
+    max-width: 100px;
+}
+
+.rating_avatar img {
+    width: 100%;
+    margin-bottom: 31px;
+}
+
+.rating_name {
+    font-family: 'Larken DEMO';
+    font-size: 30px;
+    font-weight: 800;
+    color: var(--border_line);
+}
+
+/* .rating_stars ul {
+    display: flex;
+    margin-bottom: 23px;
+}
+
+.fa-solid {
+    color: rgb(228, 228, 84);
+} */
+
+.five_star {
+    margin-bottom: 23px;
+    display: block;
+}
+
+.rating_text {
+    font-size: 20px;
+    font-weight: 100;
+    color: var(--border_line);
+}
+
+/* follow_insta */
+
+.follow_insta {
+    background-image: url(../assets/follow_banner.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-top: 1px solid var(--border_line);
+}
+
+.follow_heading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 47px;
+}
+
+.insta_heading {
+    color: var(--border_line);
+    font-family: 'Larken DEMO';
+    font-size: 40px;
+    font-weight: 500;
+}
+
+.insta_sub_heading {
+    color: var(--border_line);
+    font-family: 'Larken DEMO';
+    font-size: 40px;
+    font-weight: 500;
+    margin-left: 17px;
+}
+
+.insta_card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 65px;
+}
+
+.insta_card_img {
+    margin-left: 8.75px;
+}
+
+.insta_card_img img {
+    max-width: 318px;
+}
+
+/* footer section */
+.footer{
+    background-image: url('../assets/footer_back.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.footer_logo_title {
+    font-size: 40px;
+    font-family: 'Roashe';
+    color: var(--border_line);
+}
+
+.footer_about_title{
+    font-family: 'Larken DEMO';
+    color: var(--footer_about);
+    font-size: 32px;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+
+/* PARAGRAPH */
+
+.footer_abt_desc{
+    max-width: 600px;
+}
+.footer_desc {
+    font-family: 'Larken DEMO';
+    font-size: 30px;
+    font-weight: 400;
+    color: var(--footer_about_desc);
+    margin-bottom: 34px;
+}
+
+/* LINKS */
+
+.footer_link_heading{
+    color: var(--footer_about);
+    font-size: 32px;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+.footer_links {
+    list-style: none;
+}
+
+.footer_links li {
+    margin-bottom: 26px;
+}
+
+.footer_links a {
+    color: var(--border_line);
+    text-decoration: none;
+    font-family: 'Larken DEMO';
+    font-size: 24px;
+    font-weight: 100;
+}
+
+/* SOCIAL ICONS */
+.footer_social {
+    display: flex;
+}
+
+.footer_social a {
+    width: 40px;
+    height: 40px;
+    border: 1px solid #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color:var(--border_line);
+    text-decoration: none;
+    margin-left: 13px;
+}
+
+.ph_no {
+    color: var(--border_line);
+}
+
+.email_id{
+    color: var(--border_line);
+}
+
+/* FORM */
+.newsletter_form {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #777;
+    padding-bottom: 10px;
+}
+
+.newsletter_form input {
+    width: 100%;
+    background: none;
+    border: none;
+    outline: none;
+    color: #fff;
+}
+
+.newsletter_form button {
+    background-color: #c7aa87;
+    border: none;
+    border-radius: 6px;
+}
+
+.submit{
+    color:var(--border_line);
+    padding-left: 4px;
+    padding-right: 4px;
+    font-size: 14px;
+    font-family: 'Playfair Display';
+}
+
+/* BOTTOM */
+.footer_bottom {
+    margin-top: 60px;
+}
+
+.copyright{
+    font-family: 'Larken DEMO';
+    font-size: 22px;
+    font-weight: 100;
+    color: var(--border_line);
+}
