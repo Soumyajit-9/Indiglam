@@ -2,6 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
 :root {
@@ -144,7 +145,7 @@ h2 {
 .nav_bar {
     background-color: rgba(248, 248, 248, 0.2);
     padding: 16px;
-    border-bottom: 1px solid var(--border_line);
+    /* border-bottom: 1px solid var(--border_line); */
 }
 
 .nav_logo .nav_heading {
@@ -184,9 +185,17 @@ h2 {
     text-transform: capitalize;
 }
 
+.nav_links ul li a:hover{
+    color: #F1DABF;
+}
+
 .nav_icons a {
     color: var(--nav-links-color);
     margin-left: 22px;
+}
+
+.nav_icons a:hover{
+     color: #F1DABF;
 }
 
 .nav_icon {
@@ -254,7 +263,7 @@ h2 {
     background-size: cover;
     background-position: center;
     position: absolute;
-    top: 65%;
+    top: 75%;
     left: 10%;
 }
 
@@ -270,8 +279,8 @@ h2 {
 .main_right_img {
     max-width: 239px;
     position: absolute;
-    top: 45%;
-    right: 15%;
+    top: 55%;
+    right: 5%;
 }
 
 .main_right_img img {
@@ -288,8 +297,8 @@ h2 {
 .ringht_content_desc {
     max-width: 294px;
     position: absolute;
-    top: 90%;
-    right: 10%;
+    top: 100%;
+    right: 4%;
 }
 
 .ringht_content_desc p {
@@ -297,6 +306,7 @@ h2 {
     font-size: 36px;
     font-family: 'Larken DEMO';
     font-weight: 400;
+    border-bottom: 1px solid var(--border_line);
 }
 
 .banner_btn_wrap {
@@ -311,8 +321,6 @@ h2 {
     max-width: 296px;
     border-radius: 74px;
     border: none;
-
-
 }
 
 .banner_btn {
@@ -330,18 +338,14 @@ h2 {
     margin-left: 16px;
 }
 
-.banner_card_one {
-    background-image: url('../assets/grounwithhand.png');
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
-    margin-bottom: 1028px;
+.banner_card_section{
+    margin-bottom: 136px;
+    padding-top: 74px;
 }
 
 .banner_img {
     max-width: 586px;
 }
-
 
 .banner_card_content {
     padding: 69px 28px 23px 28px;
@@ -393,6 +397,31 @@ h2 {
 .banner_btn2_right_arrow {
     max-width: 91px;
 }
+
+/* newjewellary */
+
+.newjewellary{
+    border-top: 1px solid var(--border_line);
+}
+
+.section_header_nj{
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 77px;
+    margin-bottom:70px;
+}
+
+.section_heding_nj{
+    font-family: 'Playfair Display';
+    font-size: 55px;
+    font-weight: 400;
+    color: var(--highlight-btn);
+}
+
+
+
+
 
 /* new_arrivals */
 
@@ -476,6 +505,7 @@ h2 {
 .new_arrivals_2nd_part {
     display: flex;
     justify-content: space-between;
+    margin-bottom: 103px;
 }
 
 .second_head {
@@ -647,8 +677,8 @@ h2 {
 
 .aesthetic_ellipse_up {
     position: absolute;
-    top: 35px;
-    right: 40px;
+    top:38px ;
+    right:5px ;
     overflow: hidden;
 }
 
@@ -660,8 +690,8 @@ h2 {
 
 .aesthetic_ellipse_lower {
     position: absolute;
-    bottom: -80px;
-    left: 90px;
+    bottom: -70px;
+    left: 58px;
 }
 
 .aesthetic_ellipse_lower img {
@@ -772,6 +802,7 @@ h2 {
     background-repeat: no-repeat;
     background-size: cover;
     border-top: 1px solid var(--border_line);
+    border-bottom: 1px solid var(--border_line);
 }
 
 .follow_heading {
@@ -779,6 +810,7 @@ h2 {
     justify-content: center;
     align-items: center;
     margin-bottom: 47px;
+    padding-top: 65px;
 }
 
 .insta_heading {
@@ -803,9 +835,9 @@ h2 {
     margin-bottom: 65px;
 }
 
-.insta_card_img {
+/* .insta_card_img {
     margin-left: 8.75px;
-}
+} */
 
 .insta_card_img img {
     max-width: 318px;
@@ -813,10 +845,11 @@ h2 {
 
 /* footer section */
 .footer{
-    background-image: url('../assets/footer_back.png');
+    background-image: url('../assets/05.png');
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
+    padding-top: 70px;
 }
 
 .footer_logo_title {
@@ -871,6 +904,10 @@ h2 {
     font-weight: 100;
 }
 
+ .footer_links li a:hover{
+    color: #bfb5aa;
+}
+
 /* SOCIAL ICONS */
 .footer_social {
     display: flex;
@@ -887,6 +924,10 @@ h2 {
     color:var(--border_line);
     text-decoration: none;
     margin-left: 13px;
+}
+
+.footer_social a:hover{
+     color: #bfb5aa;
 }
 
 .ph_no {
@@ -932,9 +973,10 @@ h2 {
     margin-top: 60px;
 }
 
-.copyright{
+.footer_bottom p{
     font-family: 'Larken DEMO';
     font-size: 22px;
     font-weight: 100;
     color: var(--border_line);
+    text-align: left;
 }
